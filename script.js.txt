@@ -1,0 +1,17 @@
+document.getElementById("registerForm").addEventListener("submit", function(event){
+  event.preventDefault();
+
+  const name = document.getElementById("name").value;
+  const rollno = document.getElementById("rollno").value;
+  const email = document.getElementById("email").value;
+  const dept = document.getElementById("dept").value;
+
+  const output = document.getElementById("output");
+  output.innerHTML = `<h3>Registered Student:</h3>
+                      <p><b>Name:</b> ${name}</p>
+                      <p><b>Roll No:</b> ${rollno}</p>
+                      <p><b>Email:</b> ${email}</p>
+                      <p><b>Department:</b> ${dept}</p>`;
+  
+  document.getElementById("registerForm").reset();
+});
